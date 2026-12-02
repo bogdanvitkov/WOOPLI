@@ -1,0 +1,87 @@
+name: Bug report
+description: Something in WOOPLI does not work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time! A security problem? Please do **not** report it here — see [SECURITY.md](https://github.com/bogdanvitkov/WOOPLI/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: WOOPLI version
+      description: Settings → Updates shows it, e.g. "WOOPLI 0.1.427".
+      placeholder: "0.1.427"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Launcher
+        - Notes
+        - Translate
+        - Screenshots or screen recording
+        - Photo viewer
+        - Video viewer
+        - Dictation
+        - Ask WOOPLI / AI assistant
+        - E-mail and messengers
+        - Calendar, clock, weather
+        - Settings or components download
+        - Installing or updating
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: "When I … WOOPLI … but I expected …"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. …
+    validations:
+      required: false
+  - type: input
+    id: hardware
+    attributes:
+      label: Graphics card and screens (if it is about dictation, translation, recording or display)
+      placeholder: "NVIDIA RTX 4070, two monitors at 150 % and 100 %"
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: |
+        `%LOCALAPPDATA%\de.woopli.panel\logs\woopli.log` — paste the last lines around the time it happened.
+        Please look through it first: it may contain names of your files or folders.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or a short video (optional)
+      description: Drag files here. Please make sure nothing private is visible.
+    validations:
+      required: false

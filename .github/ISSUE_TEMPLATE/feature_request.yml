@@ -1,0 +1,26 @@
+name: Idea or wish
+description: Something WOOPLI could do, or do better.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: wish
+    attributes:
+      label: What would you like WOOPLI to do?
+      placeholder: "I would like to … so that …"
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: Another program, a workaround, or not at all — this helps to understand what matters.
+    validations:
+      required: false
+  - type: textarea
+    id: pictures
+    attributes:
+      label: A sketch or a screenshot (optional)
+      description: Drag files here.
+    validations:
+      required: false
